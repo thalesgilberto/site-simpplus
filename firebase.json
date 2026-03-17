@@ -1,8 +1,10 @@
 {
   "hosting": {
+    "target": "site",
     "public": ".",
     "ignore": [
       "firebase.json",
+      ".firebaserc",
       "**/node_modules/**",
       ".git/**",
       "README.md"
